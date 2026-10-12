@@ -2,6 +2,10 @@
 
 一个面向 **ELEKSMAKER EM-TouchFish II / TF05（摸鱼二代）** 的轻量 Web Serial 按键配置扩展页面。
 
+**55 秒了解项目**
+
+https://github.com/user-attachments/assets/ca8c2d3a-4480-4d4b-b919-9f9f6dc43686
+
 ![界面展示](./docs/images/image-20260907221250247.png)
 
 **在线使用：** https://keru-s.github.io/touchfish-extended-configurator/
