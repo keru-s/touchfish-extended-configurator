@@ -2,13 +2,13 @@
 
 一个面向 **ELEKSMAKER EM-TouchFish II / TF05（摸鱼二代）** 的轻量 Web Serial 按键配置扩展页面。
 
-**55 秒了解项目**
+[▶ 观看 55 秒演示](https://keru-s.github.io/touchfish-extended-configurator/touchfish-promo.mp4) · [在线使用](https://keru-s.github.io/touchfish-extended-configurator/)
 
-https://github.com/user-attachments/assets/ca8c2d3a-4480-4d4b-b919-9f9f6dc43686
+[![TouchFish 扩展配置器演示](./docs/images/touchfish-poster.jpg)](https://keru-s.github.io/touchfish-extended-configurator/touchfish-promo.mp4)
 
-![界面展示](./docs/images/image-20260907221250247.png)
+未连接时可以预览键位、选择快捷键。连接后，蓝点表示待写入的草稿。点击写入只会发送当前选中位置的配置，发送后可刷新核对。
 
-**在线使用：** https://keru-s.github.io/touchfish-extended-configurator/
+![TouchFish 配置界面](./docs/images/touchfish.png)
 
 > 请使用最新版 Chrome 或 Edge，并通过 USB 连接 TF05。
 
